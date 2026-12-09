@@ -1,80 +1,140 @@
-# CUDA Image Processing
+# CUDA Image Processing – GPU-Accelerated Box Blur
 
-A small CUDA project that applies a box blur to a PPM image. Each CUDA thread processes one output pixel, allowing many pixels to be processed in parallel on the GPU.
+## Overview
+
+This project implements **box blur image processing using NVIDIA CUDA**. It applies a blur filter to PPM images by distributing pixel computations across GPU threads.
+
+The project demonstrates how CUDA can be used to accelerate an image-processing task and process multiple images using a batch execution script.
 
 ## Features
 
-- Reads and writes binary PPM (`P6`) images.
-- Applies a configurable box blur using a CUDA kernel.
-- Handles image boundaries by clamping sample coordinates.
-- Provides a simple command-line interface.
+- CUDA-based box blur implementation.
+- Configurable blur radius through command-line arguments.
+- Support for small and large PPM images.
+- Dataset generation script that creates 200 test images.
+- Batch processing script to process all generated images.
+- CUDA event-based GPU execution timing.
+
+## Project Structure
+
+```text
+cuda-image-processing/
+├── README.md
+├── CMakeLists.txt
+├── .gitignore
+├── src/
+│   ├── main.cu
+│   ├── image_kernels.cu
+│   └── image_kernels.cuh
+└── scripts/
+    ├── generate_dataset.py
+    └── run_batch.sh
+```
 
 ## Requirements
 
-- NVIDIA GPU with a compatible CUDA-capable driver
-- CUDA Toolkit (`nvcc`)
-- CMake 3.18 or newer
+- NVIDIA GPU with CUDA support
+- CUDA Toolkit (including `nvcc`)
+- C++17-compatible compiler
+- Python 3
 
-## Build
+## Compilation
 
-```bash
-cmake -S . -B build
-cmake --build build -j
-```
-
-Alternatively, compile directly:
+Compile the CUDA source files using:
 
 ```bash
 nvcc -std=c++17 -O2 src/main.cu src/image_kernels.cu -o cuda_blur
 ```
 
-## Run
+## Running the Program
+
+The program accepts three command-line arguments:
 
 ```bash
-./build/cuda_blur input.ppm output.ppm [radius]
+./cuda_blur <input_image> <output_image> <blur_radius>
 ```
 
-Example:
+For example:
 
 ```bash
-./build/cuda_blur input.ppm blurred.ppm 3
+./cuda_blur input.ppm output.ppm 2
 ```
 
-`radius` is optional and defaults to `2`. A radius of `2` uses a 5 × 5 neighborhood for each output pixel.
+This processes `input.ppm` using a box blur radius of 2 and saves the result as `output.ppm`.
 
-## Input format
-
-The input must be a binary PPM image (`P6`) with 8-bit RGB channels. Convert an image to PPM with ImageMagick, for example:
+Another example using a larger image:
 
 ```bash
-magick photo.jpg -depth 8 input.ppm
+./cuda_blur large_input.ppm large_output.ppm 3
 ```
 
-## How it works
+The program reports the image dimensions, processing time, and output location.
 
-1. The host reads the PPM image into an RGB byte array.
-2. The input pixels are copied from host memory to GPU memory.
-3. A CUDA kernel assigns one thread to each output pixel. The thread averages the RGB values in the surrounding square neighborhood.
-4. The output is copied back to host memory and written as a PPM image.
+## Dataset Generation
 
-The implementation is intended as a clear starter project. Performance depends on image dimensions, GPU model, and blur radius. No speedup is claimed without measurements on the target machine.
+A Python script generates 200 test images, each with dimensions of 128 × 128 pixels.
 
-## Repository structure
+Run:
+
+```bash
+python3 scripts/generate_dataset.py
+```
+
+The generated images are stored in:
 
 ```text
-.
-├── CMakeLists.txt
-├── README.md
-├── .gitignore
-└── src
-    ├── image_kernels.cu
-    ├── image_kernels.cuh
-    └── main.cu
+dataset/
+└── input/
 ```
 
-## Suggested extensions
+## Batch Processing
 
-- Add grayscale conversion or edge detection.
-- Compare GPU execution time with a CPU implementation.
-- Experiment with different block dimensions.
-- Record results for several image sizes and blur radii.
+To process all generated images, run:
+
+```bash
+chmod +x scripts/run_batch.sh
+./scripts/run_batch.sh
+```
+
+The script processes each input image using the CUDA executable and saves the corresponding blurred image in:
+
+```text
+dataset/
+└── output/
+```
+
+The batch script invokes the CUDA program separately for each image.
+
+## Implementation
+
+The project uses CUDA to parallelize the box blur operation.
+
+For each output pixel, the kernel:
+1. Identifies the neighboring pixels within the specified blur radius.
+2. Computes the average color values of the neighboring pixels.
+3. Writes the averaged values to the corresponding output pixel.
+
+The GPU executes pixel computations in parallel, allowing many pixels to be processed simultaneously.
+
+## Testing
+
+The implementation was tested on:
+
+| Test case | Image dimensions | Blur radius |
+|---|---:|---:|
+| Small image | 256 × 256 | 2 |
+| Large image | 2048 × 2048 | 3 |
+| Generated dataset | 200 images of 128 × 128 | 2 |
+
+The batch execution successfully processed all 200 generated images and produced 200 output images.
+
+## Technologies Used
+
+- **CUDA C++** – GPU programming and parallel computation
+- **Python** – Test dataset generation
+- **Bash** – Batch execution
+- **PPM** – Input and output image format
+
+## Author
+
+Navya Gupta
