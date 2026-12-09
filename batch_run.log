@@ -1,0 +1,406 @@
+Starting CUDA batch image processing...
+GPU kernel execution time: 0.014336 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_000.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_001.ppm
+GPU kernel execution time: 0.0152 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_002.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_003.ppm
+GPU kernel execution time: 0.016288 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_004.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_005.ppm
+GPU kernel execution time: 0.015168 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_006.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_007.ppm
+GPU kernel execution time: 0.014336 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_008.ppm
+GPU kernel execution time: 0.016576 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_009.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_010.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_011.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_012.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_013.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_014.ppm
+GPU kernel execution time: 0.016544 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_015.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_016.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_017.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_018.ppm
+GPU kernel execution time: 0.015168 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_019.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_020.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_021.ppm
+GPU kernel execution time: 0.015136 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_022.ppm
+GPU kernel execution time: 0.016608 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_023.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_024.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_025.ppm
+GPU kernel execution time: 0.016224 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_026.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_027.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_028.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_029.ppm
+GPU kernel execution time: 0.016192 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_030.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_031.ppm
+GPU kernel execution time: 0.016256 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_032.ppm
+GPU kernel execution time: 0.015232 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_033.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_034.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_035.ppm
+GPU kernel execution time: 0.015392 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_036.ppm
+GPU kernel execution time: 0.015328 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_037.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_038.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_039.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_040.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_041.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_042.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_043.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_044.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_045.ppm
+GPU kernel execution time: 0.015232 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_046.ppm
+GPU kernel execution time: 0.015328 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_047.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_048.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_049.ppm
+GPU kernel execution time: 0.014336 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_050.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_051.ppm
+GPU kernel execution time: 0.01728 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_052.ppm
+GPU kernel execution time: 0.017408 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_053.ppm
+GPU kernel execution time: 0.014336 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_054.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_055.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_056.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_057.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_058.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_059.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_060.ppm
+GPU kernel execution time: 0.014336 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_061.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_062.ppm
+GPU kernel execution time: 0.014336 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_063.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_064.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_065.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_066.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_067.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_068.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_069.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_070.ppm
+GPU kernel execution time: 0.016224 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_071.ppm
+GPU kernel execution time: 0.017312 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_072.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_073.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_074.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_075.ppm
+GPU kernel execution time: 0.016192 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_076.ppm
+GPU kernel execution time: 0.017408 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_077.ppm
+GPU kernel execution time: 0.017408 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_078.ppm
+GPU kernel execution time: 0.017408 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_079.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_080.ppm
+GPU kernel execution time: 0.016256 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_081.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_082.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_083.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_084.ppm
+GPU kernel execution time: 0.0144 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_085.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_086.ppm
+GPU kernel execution time: 0.01728 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_087.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_088.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_089.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_090.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_091.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_092.ppm
+GPU kernel execution time: 0.014336 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_093.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_094.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_095.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_096.ppm
+GPU kernel execution time: 0.015328 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_097.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_098.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_099.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_100.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_101.ppm
+GPU kernel execution time: 0.01728 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_102.ppm
+GPU kernel execution time: 0.016352 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_103.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_104.ppm
+GPU kernel execution time: 0.016288 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_105.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_106.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_107.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_108.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_109.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_110.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_111.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_112.ppm
+GPU kernel execution time: 0.017408 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_113.ppm
+GPU kernel execution time: 0.014336 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_114.ppm
+GPU kernel execution time: 0.015456 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_115.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_116.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_117.ppm
+GPU kernel execution time: 0.015328 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_118.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_119.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_120.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_121.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_122.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_123.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_124.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_125.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_126.ppm
+GPU kernel execution time: 0.015136 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_127.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_128.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_129.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_130.ppm
+GPU kernel execution time: 0.016256 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_131.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_132.ppm
+GPU kernel execution time: 0.015424 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_133.ppm
+GPU kernel execution time: 0.015456 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_134.ppm
+GPU kernel execution time: 0.015552 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_135.ppm
+GPU kernel execution time: 0.014336 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_136.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_137.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_138.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_139.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_140.ppm
+GPU kernel execution time: 0.015264 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_141.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_142.ppm
+GPU kernel execution time: 0.015136 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_143.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_144.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_145.ppm
+GPU kernel execution time: 0.016256 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_146.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_147.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_148.ppm
+GPU kernel execution time: 0.015296 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_149.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_150.ppm
+GPU kernel execution time: 0.015328 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_151.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_152.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_153.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_154.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_155.ppm
+GPU kernel execution time: 0.01632 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_156.ppm
+GPU kernel execution time: 0.017408 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_157.ppm
+GPU kernel execution time: 0.015424 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_158.ppm
+GPU kernel execution time: 0.015264 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_159.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_160.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_161.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_162.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_163.ppm
+GPU kernel execution time: 0.015552 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_164.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_165.ppm
+GPU kernel execution time: 0.015232 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_166.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_167.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_168.ppm
+GPU kernel execution time: 0.015328 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_169.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_170.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_171.ppm
+GPU kernel execution time: 0.017184 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_172.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_173.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_174.ppm
+GPU kernel execution time: 0.015168 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_175.ppm
+GPU kernel execution time: 0.017344 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_176.ppm
+GPU kernel execution time: 0.016192 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_177.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_178.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_179.ppm
+GPU kernel execution time: 0.014528 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_180.ppm
+GPU kernel execution time: 0.014336 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_181.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_182.ppm
+GPU kernel execution time: 0.016288 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_183.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_184.ppm
+GPU kernel execution time: 0.015136 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_185.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_186.ppm
+GPU kernel execution time: 0.0152 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_187.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_188.ppm
+GPU kernel execution time: 0.016384 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_189.ppm
+GPU kernel execution time: 0.016224 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_190.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_191.ppm
+GPU kernel execution time: 0.015456 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_192.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_193.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_194.ppm
+GPU kernel execution time: 0.015296 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_195.ppm
+GPU kernel execution time: 0.147456 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_196.ppm
+GPU kernel execution time: 0.017408 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_197.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_198.ppm
+GPU kernel execution time: 0.01536 ms\nProcessed 128x128 image with box-blur radius 2.
+Saved result to dataset/output/image_199.ppm
+--------------------------------
+Batch processing completed!
+Images processed: 200
+Output directory: dataset/output
+--------------------------------
