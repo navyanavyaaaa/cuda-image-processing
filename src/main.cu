@@ -110,19 +110,42 @@ int main(int argc, char** argv) {
         unsigned char* device_input = nullptr;
         unsigned char* device_output = nullptr;
 
-        CheckCuda(cudaMalloc(&device_input, byte_count), "cudaMalloc input");
+        CheckCuda(cudaMalloc(reinterpret_cast<void**>(&device_input), byte_count),"cudaMalloc input");
         try {
-            CheckCuda(cudaMalloc(&device_output, byte_count),
-                      "cudaMalloc output");
+            CheckCuda(cudaMalloc(reinterpret_cast<void**>(&device_output), byte_count),"cudaMalloc output");
             CheckCuda(cudaMemcpy(device_input, image.pixels.data(), byte_count,
                                  cudaMemcpyHostToDevice),
                       "Copy input to GPU");
 
+            cudaEvent_t start_event;
+            cudaEvent_t stop_event;
+
+            CheckCuda(cudaEventCreate(&start_event), "Create start event");
+            CheckCuda(cudaEventCreate(&stop_event), "Create stop event");
+
+            CheckCuda(cudaEventRecord(start_event), "Record start event");
+
             LaunchBoxBlur(device_input, device_output, image.width,
-                          image.height, radius);
+                        image.height, radius);
 
             CheckCuda(cudaGetLastError(), "Launch box blur kernel");
-            CheckCuda(cudaDeviceSynchronize(), "Wait for box blur kernel");
+
+            CheckCuda(cudaEventRecord(stop_event), "Record stop event");
+            CheckCuda(cudaEventSynchronize(stop_event), "Wait for kernel");
+
+            float kernel_time_ms = 0.0f;
+
+            CheckCuda(cudaEventElapsedTime(&kernel_time_ms,
+                                        start_event, stop_event),
+                    "Calculate kernel time");
+
+            CheckCuda(cudaEventDestroy(start_event), "Destroy start event");
+            CheckCuda(cudaEventDestroy(stop_event), "Destroy stop event");
+
+            std::cout << "GPU kernel execution time: "
+                    << kernel_time_ms << " ms\\n";
+
+            CheckCuda(cudaDeviceSynchronize(), "Wait for GPU");
             CheckCuda(cudaMemcpy(output.data(), device_output, byte_count,
                                  cudaMemcpyDeviceToHost),
                       "Copy output from GPU");
